@@ -1,6 +1,6 @@
 # vizion project
 
-A planner for college students on semester or quarter systems — tracks
+A planner for college students on semester or quarter systems - tracks
 courses, assignments, and workload so busy weeks don't sneak up on you.
 
 ## Tech stack
